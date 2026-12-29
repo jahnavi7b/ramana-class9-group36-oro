@@ -1,0 +1,6 @@
+{
+  "name": "Abacus",
+  "description": "A precision calculator suite featuring standard, scientific, unit conversion, and financial calculators with a persistent calculation tape and keyboard support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
